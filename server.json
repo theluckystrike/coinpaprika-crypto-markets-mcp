@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/coinpaprika-crypto-markets-mcp",
+  "title": "CoinPaprika Crypto Markets MCP",
+  "description": "Live CoinPaprika global crypto stats, tickers, rankings, asset search, and profiles.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/coinpaprika-crypto-markets-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/coinpaprika-crypto-markets-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://coinpaprika-crypto-markets-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
